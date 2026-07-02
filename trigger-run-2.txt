@@ -1,0 +1,4 @@
+Triggering GitHub Actions Pages deploy (second attempt)
+Timestamp: 2026-07-02T06:40:00Z
+
+This file forces a new push to trigger the GitHub Actions workflow.
