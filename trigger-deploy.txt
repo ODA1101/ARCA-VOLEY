@@ -1,0 +1,4 @@
+Triggering GitHub Actions Pages deploy
+Timestamp: 2026-07-02T06:30:00Z
+
+Este archivo fue creado automáticamente para forzar un push y disparar el workflow de despliegue a gh-pages.
